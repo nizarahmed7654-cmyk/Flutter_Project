@@ -39,7 +39,7 @@ int selectedIndex=0;
         BottomNavigationBarItem(icon: Icon(Icons.show_chart),label: 'Trading'),
         BottomNavigationBarItem(icon: Icon(Icons.candlestick_chart),label: 'Market'),
         BottomNavigationBarItem(icon: Icon(Icons.pie_chart_outline),label: 'Portfolio'),
-        BottomNavigationBarItem(icon: Icon(Icons.settings_accessibility_outlined),label: 'Settings'),
+        BottomNavigationBarItem(icon: Icon(Icons.settings_outlined),label: 'Settings'),
       ]),
     );
   }

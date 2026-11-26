@@ -96,6 +96,8 @@ class _HomePageState extends State<HomePage> {
                   Colors.red,
                   Colors.brown
                 ],
+                begin: Alignment.bottomLeft,
+                end: Alignment.topRight
                 ),
                 borderRadius: BorderRadius.circular(12)
               ),
@@ -164,7 +166,7 @@ class _HomePageState extends State<HomePage> {
                         spacing: 3,
                         children: [
                           Text('-160 USD',style: TextStyle(color: Colors.red,fontSize: 18, fontWeight: FontWeight.w400),),
-                          Text('17 Dec,9;00AM',style: TextStyle(color: Colors.grey,fontWeight: FontWeight.w400),),
+                          Text('17 Dec,9:00AM',style: TextStyle(color: Colors.grey,fontWeight: FontWeight.w400),),
                         ],
                       ),
                       
@@ -187,8 +189,8 @@ class _HomePageState extends State<HomePage> {
                       Column(
                         spacing: 3,
                         children: [
-                          Text('-160 USD',style: TextStyle(color: Colors.green,fontSize: 18, fontWeight: FontWeight.w400),),
-                          Text('17 Dec,9;00AM',style: TextStyle(color: Colors.grey,fontWeight: FontWeight.w400),),
+                          Text('+205 USD',style: TextStyle(color: Colors.green,fontSize: 18, fontWeight: FontWeight.w400),),
+                          Text('20 Dec,6:35PM',style: TextStyle(color: Colors.grey,fontWeight: FontWeight.w400),),
                         ],
                       ),
                       

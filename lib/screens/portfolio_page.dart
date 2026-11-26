@@ -117,11 +117,11 @@ class _PortfolioPageState extends State<PortfolioPage> {
                               mainAxisAlignment: MainAxisAlignment.center,
                               spacing: 2,
                               children: [
-                                Text('Bitcoin',style: TextStyle(color: Colors.white,),),
+                                Text('Bitcoin',style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600,),),
                                 Text('+1,877',style: TextStyle(color: Colors.green,),),
                               ],
                             ),
-                            SizedBox(width: 50,),
+                            SizedBox(width: 120,),
                             Icon(Icons.more_vert,color: Colors.white,)
                           ],
                         ),
@@ -142,11 +142,11 @@ class _PortfolioPageState extends State<PortfolioPage> {
                               mainAxisAlignment: MainAxisAlignment.center,
                               spacing: 2,
                               children: [
-                                Text('Investment',style: TextStyle(color: Colors.white,),),
-                                Text('+1,877',style: TextStyle(color: Colors.green,),),
+                                Text('Investment',style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600),),
+                                Text('+1,269',style: TextStyle(color: Colors.green,),),
                               ],
                             ),
-                            SizedBox(width: 50,),
+                            SizedBox(width: 120,),
                             Icon(Icons.more_vert,color: Colors.white,)
                           ],
                         ),
@@ -163,17 +163,24 @@ class _PortfolioPageState extends State<PortfolioPage> {
                           mainAxisAlignment: MainAxisAlignment.spaceAround,
                           spacing: 2,
                           children: [
-                            StockIcons(stockIcons: Icons.bar_chart),
+                            StockIcons(stockIcons: Icons.show_chart),
                             Column(
                               mainAxisAlignment: MainAxisAlignment.center,
                               spacing: 2,
                               children: [
-                                Text('Investment',style: TextStyle(color: Colors.white,),),
-                                Text('+1,877',style: TextStyle(color: Colors.green,),),
+                                Text('Fixed Income',style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600),),
+                                Text('61 pieces',style: TextStyle(color: Colors.grey,fontSize: 12),),
                               ],
                             ),
                             SizedBox(width: 50,),
-                            Icon(Icons.more_vert,color: Colors.white,)
+                            Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              spacing: 4,
+                              children: [
+                                Text('\$92,112.0',style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600),),
+                                Text('+\$15.10(0.65%)',style: TextStyle(color: Colors.green,fontSize: 12, fontWeight: FontWeight.w400),)
+                              ],
+                            )
                           ],
                         ),
                       ), Container(
@@ -192,39 +199,23 @@ class _PortfolioPageState extends State<PortfolioPage> {
                               mainAxisAlignment: MainAxisAlignment.center,
                               spacing: 2,
                               children: [
-                                Text('Investment',style: TextStyle(color: Colors.white,),),
-                                Text('+1,877',style: TextStyle(color: Colors.green,),),
+                                Text('Golden Fund',style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600),),
+                                Text('12 pieces',style: TextStyle(color: Colors.grey,fontSize: 12)),
                               ],
                             ),
                             SizedBox(width: 50,),
-                            Icon(Icons.more_vert,color: Colors.white,)
-                          ],
-                        ),
-                      ), Container(
-                        height: 80,
-                        width: double.infinity,
-                        decoration: BoxDecoration(
-                          color: lightDark,
-                          borderRadius: BorderRadius.circular(10)
-                        ),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.spaceAround,
-                          spacing: 2,
-                          children: [
-                            StockIcons(stockIcons: Icons.bar_chart),
                             Column(
                               mainAxisAlignment: MainAxisAlignment.center,
-                              spacing: 2,
+                              spacing: 4,
                               children: [
-                                Text('Investment',style: TextStyle(color: Colors.white,),),
-                                Text('+1,877',style: TextStyle(color: Colors.green,),),
+                                Text('\$85,051.0',style: TextStyle(color: Colors.white,fontWeight: FontWeight.w600),),
+                                Text('+\$21.32(0.65%)',style: TextStyle(color: Colors.green,fontSize: 12, fontWeight: FontWeight.w400),)
                               ],
-                            ),
-                            SizedBox(width: 50,),
-                            Icon(Icons.more_vert,color: Colors.white,)
+                            )
                           ],
                         ),
-                      ),
+                      ), 
+                     
                   ],
         ),
       ),

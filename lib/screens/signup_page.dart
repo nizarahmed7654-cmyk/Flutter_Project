@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_project1/custom_widgets/custom_auth_widgets.dart';
 import 'package:flutter_project1/screens/home_page.dart';
 import 'package:flutter_project1/screens/login_page.dart';
+import 'package:flutter_project1/screens/root_page.dart';
 
 
 class SignupPage extends StatefulWidget {
@@ -22,7 +23,7 @@ var confirmPasswordController=TextEditingController();
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.black,
-      body: SafeArea(child: Padding(padding: EdgeInsetsGeometry.symmetric(horizontal: 10,vertical: 10),
+      body: SafeArea(child: Padding(padding: EdgeInsetsGeometry.symmetric(horizontal: 10,vertical: 15),
       child: SingleChildScrollView(
         scrollDirection: Axis.vertical,
         child: Center(
@@ -33,7 +34,7 @@ var confirmPasswordController=TextEditingController();
               // mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Text('Create account',style: TextStyle(fontSize: 40,fontWeight: FontWeight.bold,color: Colors.white),),
-                Text('You will get 7 days free trial on creating new account.\nMake sure you use correct informations',
+                Text('You will get 7 days free trial on creating new account.\n          Make sure you use correct informations',
                 style: TextStyle(fontSize: 16,fontWeight: FontWeight.w400,color: Colors.grey),),
                 SizedBox(height: 8,),
                 Row(
@@ -164,9 +165,15 @@ var confirmPasswordController=TextEditingController();
                TextFormField(
                 controller: passwordController,
                 validator: (value) {
-                  if(value!.length<8){
-                    return 'Enter atleast 8 characters';
-                  }
+                   if(value!.isEmpty){
+                          return "Enter password to continue";
+                        }
+                        else if(value.length<8){
+                          return "Password must be atleast 8 characters long";
+                        }
+                        else if(!RegExp(r'[0-9]').hasMatch(value)){
+                          return "Password must contain atleast one number";
+                        }
                 },
                 style: TextStyle(
                   color: Colors.white
@@ -212,6 +219,15 @@ var confirmPasswordController=TextEditingController();
                   if(passwordController.text!=confirmPasswordController.text){
                     return 'Passwords do not math';
                   }
+                  else if(value!.isEmpty){
+                          return "Enter password to continue";
+                        }
+                        else if(value.length<8){
+                          return "Password must be atleast 8 characters long";
+                        }
+                        else if(!RegExp(r'[0-9]').hasMatch(value)){
+                          return "Password must contain atleast one number";
+                        }
                 },
                 style: TextStyle(
                   color: Colors.white
@@ -252,7 +268,7 @@ var confirmPasswordController=TextEditingController();
                ),
                SizedBox(height: 8,),
                Container(
-                height: 80,
+                height: 70,
                 width: double.infinity,
                 decoration: BoxDecoration(
                   color: Colors.deepOrange,
@@ -265,7 +281,7 @@ var confirmPasswordController=TextEditingController();
                   ),
                   onPressed: (){
                     if(signupkey.currentState!.validate()){
-                      Navigator.push(context, MaterialPageRoute(builder: (context) => HomePage(),));
+                      Navigator.push(context, MaterialPageRoute(builder: (context) => RootPage(),));
                     }
                   }, child: Text('Sign in',style: TextStyle(fontSize: 26),)),
                )
